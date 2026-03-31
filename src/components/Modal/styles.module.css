@@ -1,0 +1,25 @@
+.modal {
+    background-color: rgba(0, 0, 0, .3);
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-body {
+    background-color: #F5F5F5;
+    height: 300px;
+    width: 500px;
+    padding: 1em;
+    border-radius: 1em;
+}
+
+.modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
